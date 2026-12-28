@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi 👋, I'm Prapti Shah
 
-<!--
-**praptishah0606-byte/praptishah0606-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Web Developer | Python Developer | AI & ML Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub Profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am an IT graduate currently pursuing Integrated M.Sc. IT at GLS University, Ahmedabad, India.
+
+## 👩‍💻 About Me
+- 🎓 B.Sc. IT Graduate
+- 📚 Currently pursuing Integrated M.Sc. IT
+- 💻 Interested in Web Development and Python Development
+- 🤖 Exploring AI, Machine Learning and AI Automation
+- 🌱 Always learning and building new projects
+
+## 🛠️ Technical Skills
+- **Languages:** Python, HTML, CSS, JavaScript
+- **Frameworks:** Django, React
+- **Database:** SQL, SQLite
+- **Tools:** Git, GitHub, VS Code
+
+## 🚀 Featured Projects
+- [Prapti Portfolio](https://prapti-portfolio-brown.vercel.app)
+- [TokenWise](https://github.com/praptishah0606-byte/Tokenwise)
+- [Library Management System](https://github.com/praptishah0606-byte/Library-Management-System)
+- CertiChain – Blockchain-Based Digital Certificate Verification System (In Development)
+
+## 🌐 Connect With Me
+- [LinkedIn](https://www.linkedin.com/in/prapti-shah-709512374/)
+- [Portfolio](https://prapti-portfolio-brown.vercel.app)
+- Email: praptishah0606@gmail.com
+
+---
+⭐ Thanks for visiting my profile!
